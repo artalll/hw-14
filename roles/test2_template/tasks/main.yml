@@ -1,0 +1,8 @@
+---
+- name: Create /tmp/test2 from template with hostname
+  ansible.builtin.template:
+    src: test2.j2
+    dest: /tmp/test2
+    owner: root
+    group: root
+    mode: '0644'

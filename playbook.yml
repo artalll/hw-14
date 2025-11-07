@@ -1,0 +1,9 @@
+---
+- name: Apply hw-14 roles
+  hosts: all
+  become: yes
+
+  roles:
+    - common
+    - test1_file
+    - test2_template
